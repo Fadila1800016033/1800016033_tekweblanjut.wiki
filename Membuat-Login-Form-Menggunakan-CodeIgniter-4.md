@@ -1,11 +1,11 @@
 ## 1. Mendownload CodeIgniter 4 
-      Langkah pertama yang dilakukan untuk memulai untuk membuat Login Form menggunakan CodeIgniter 4 yaitu dengan mendownloadnya menggunay browser dengan menuliskan kata kunci Download CodeIgniter 4 atau yang lainnya. tampilan yang akan muncul makan akan seperti pada Gambar 1. pada website CodeIgniter tersebut kita bisa memilih versi CodeIgniter yang akan kita download karena pada materi ini kita akan menggunakan CodeIgniter 4 maka yang kita download yaitu CodeIgniter 4. 
+Langkah pertama yang dilakukan untuk memulai untuk membuat Login Form menggunakan CodeIgniter 4 yaitu dengan mendownloadnya menggunay browser dengan menuliskan kata kunci Download CodeIgniter 4 atau yang lainnya. tampilan yang akan muncul makan akan seperti pada Gambar 1. pada website CodeIgniter tersebut kita bisa memilih versi CodeIgniter yang akan kita download karena pada materi ini kita akan menggunakan CodeIgniter 4 maka yang kita download yaitu CodeIgniter 4. 
 
 ![1 1](https://user-images.githubusercontent.com/62318507/86876399-d8d8a100-c10e-11ea-8f19-bab4b6a8e03e.PNG) 
 Gambar 1
 
 ## 2. Memindahkan Kedalam Htdocs 
-      Selanjutnya ketika kita sudah selesai mendwonload kita bisa mengestark file tersebut jika sudah di ekstrak folder tersebut bisa kita pindahkan ke XAMPP / htdocs (Jika menggunakan Windows) kemudian kita bebas merename folder tersebut sesuai keinginan kita agar mempermudah.
+ Selanjutnya ketika kita sudah selesai mendwonload kita bisa mengestark file tersebut jika sudah di ekstrak folder tersebut bisa kita pindahkan ke XAMPP / htdocs (Jika menggunakan Windows) kemudian kita bebas merename folder tersebut sesuai keinginan kita agar mempermudah.
 
 ![1](https://user-images.githubusercontent.com/62318507/86876409-dece8200-c10e-11ea-9f91-f4598075b7e3.PNG) 
 Gambar 2
