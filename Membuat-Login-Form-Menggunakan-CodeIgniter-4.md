@@ -21,6 +21,7 @@ Selanjutnya yaitu mengkonfigurasi database yang telah kita buat dengan CodeIgnit
 _** htdocs / ci4App / App / Config **_ Setelah itu pada bagian hostname disi dengan localhost, user name diisi dengan root dan kemudian pada bagian database disi dengan nama database yang telah kita buat.
 
 ![4](https://user-images.githubusercontent.com/62318507/86876454-f86fc980-c10e-11ea-9ef3-1f9dac6bd271.PNG)
+
 Gambar 4
 
 ## 5. Membuat Models untuk User 
