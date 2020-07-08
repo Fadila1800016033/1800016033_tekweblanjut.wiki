@@ -140,3 +140,41 @@ Kemudian pada Bottoun Logout pada file user_view.php berikan url ke function Lou
 ![22](https://user-images.githubusercontent.com/62318507/86876390-d5ddb080-c10e-11ea-9cc8-4b841199c5c1.PNG)
 
 Gambar 23
+
+## Mempush File Ke GitHub
+### 1) Buka folder yang ingin di push kemudian klik kanan pilih GitBush Here 
+
+### 2) Setelah itu tuliskan perintah git init untuk menginisialisasi 
+
+![a1](https://user-images.githubusercontent.com/62318507/86879601-86e74980-c115-11ea-9876-c0899865a0f0.PNG)
+Gambar 24
+
+### 3) Kemudian tuliskan perintah git status untuk melihat file apa saja yang belum di push 
+
+![a2](https://user-images.githubusercontent.com/62318507/86879610-8949a380-c115-11ea-805b-6edabd7035ef.PNG)
+Gambar 25 
+
+### 4) Kemudian tuliskan perintah git add . untuk memsukan file yang belum terpush 
+
+![a3](https://user-images.githubusercontent.com/62318507/86879616-8c449400-c115-11ea-8acb-f354583a3a7a.PNG)
+Gambar 26
+
+### 6) Kemudian tuliskan perintah git status lagi untuk melihat apakah sudah benar benar teradd atau belum 
+
+![a4](https://user-images.githubusercontent.com/62318507/86879624-8d75c100-c115-11ea-9705-3bec249f29dd.PNG)
+Gambar 27
+
+### 5) Setelah itu tuliskan perintah git commit -m "nama comit" 
+
+![a5](https://user-images.githubusercontent.com/62318507/86879648-98305600-c115-11ea-94b6-22ab66fb6a38.PNG)
+Gambar 28
+
+### 6) kemudian https://github.com/Fadila1800016033/1800016033_tekweblanjut
+
+![a6](https://user-images.githubusercontent.com/62318507/86879668-a4b4ae80-c115-11ea-951b-1a400074242c.PNG)
+Gambar 29
+
+### 7) Setelah itu baru push file tersebut jika berhasil maka akan seperti gambar berikut 
+
+![a7](https://user-images.githubusercontent.com/62318507/86879582-82229580-c115-11ea-9741-b0d7a769a2d2.PNG)
+Gambar 30
