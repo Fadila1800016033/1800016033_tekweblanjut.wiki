@@ -38,3 +38,29 @@ Kemudian saya mencoba menambahkan data baru sebagai berikut kemudian ketika di s
 
 
 
+# Membuat Tampilan Untuk Update Data 
+
+Selanjutnya yaitu dnegan membuat View untuk Update data dengan membuat file baru pada folder **_/htdocs/ci4App/App/Views/edit_user_view.php_**. Agar mudah saya mencopynya dari form Login yang sudah dibuat sebelumnya hanya saja ada beberapa yang di modifikasi sesuai dengan kebutuhan seperti Action yang digunakan kemudian dari masing masing table mengambil Value dari database kita. 
+
+
+Selanjutnya pada **_/Controllers/User.php_** buat function baru yaitu function **_edit()_** yang berfungsi untuk mengarahkan ke tampilan Update yang sebelumnya kita sudah buat. Kemudian function **_update_** yang berfungsi untuk menyimpan hasil perubahan yang sudah di buat. pada function Update terdapat Function UpdateUser yang akan di buat pada **_/Models/UserModel.php_** pada langkah selanjutnya.
+
+
+Kemudian pada user_view.php tambahkan aksi untuk mengupdate data. 
+
+
+Selanjutnya yaitu membuat Function updateUser pada **_/Models/UserModel.php_** 
+
+
+Jika sudah maka tampilannya akan seperti Gambar dibawah
+
+# Membuat Function Untuk Delete
+
+Langkah pertama yaitu membuat aksi untuk mendelete database sama seperti membuat aksi untuk mengupdate Data jangan lupa untuk melink ke function untuk mendeletenya.
+
+
+Setelah itu membuat Function DeleteUser pada file **_/Models/UserModel.php_** 
+
+
+Setelah itu membuat function Delete pada **_/Controllers/User.php_** 
+
